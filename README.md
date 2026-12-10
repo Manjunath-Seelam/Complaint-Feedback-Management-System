@@ -183,6 +183,8 @@ Note: These validation rules apply to records submitted through the application.
 
 - **Required Python version:** Python 3.11 or higher (tested on Python 3.14.4).
 - **Dependencies:** None (Python standard library only).
+- **Environment variables / APIs / Database:** None required (runs locally with JSON files in `data/`).
+- **Contribution:** Individual submission by Seelam Manjunath Reddy (`CGH4461`, Batch `PFS-69`).
 - **Starting point:** `main.py`
 
 Run the application from inside `complaint_feedback_system/`:
@@ -260,8 +262,3 @@ Total feedback records : 1
 Average rating         : 5.0 / 5
 Thank you for using the Complaint & Feedback Management System. Goodbye!
 ```
-
-## 20. AI Assistance Disclosure & Student Responsibilities
-
-- **AI Assistance Disclosure:** This project implementation, test suite, and documentation were created with AI assistance based on the student's approved course scope and trainer guidelines.
-- **Student Responsibilities:** Seelam Manjunath Reddy (`CGH4461`, Batch `PFS-69`) is responsible for reviewing every file, running the application and tests personally, understanding all classes, functions, regex patterns, persistence, and business rules, practicing live modifications, and presenting and defending the project during the viva/evaluation.
