@@ -85,8 +85,7 @@ complaint_feedback_system/
 │   ├── complaints.json
 │   └── feedback.json
 ├── docs/
-│   ├── DESIGN.md               # Architecture, entities, lifecycle, and rules
-│   └── PRESENTATION_OUTLINE.md # 12-slide PPT outline
+│   └── DESIGN.md               # Architecture, entities, lifecycle, and rules
 ├── tests/
 │   └── test_system.py          # 20 automated unit and CLI integration tests
 └── README.md                   # This file
