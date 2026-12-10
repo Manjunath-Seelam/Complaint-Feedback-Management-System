@@ -24,8 +24,7 @@ complaint_feedback_system/
 │   ├── complaints.json
 │   └── feedback.json
 ├── docs/
-│   ├── DESIGN.md
-│   └── PRESENTATION_OUTLINE.md
+│   └── DESIGN.md
 └── tests/
     └── test_system.py
 ```
